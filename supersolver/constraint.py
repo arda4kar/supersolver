@@ -46,6 +46,8 @@ def parse(text: str) -> ast.AST:
         return ast.parse(source, mode="eval").body
     except SyntaxError as err:
         raise SpecError(f"Cannot parse {text!r}: {err.msg}.") from err
+    except (RecursionError, MemoryError) as err:
+        raise SpecError("The rule is too long; write it with sum(... for i in range(n)) over a list.") from err
 
 
 class Reader:

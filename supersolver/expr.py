@@ -35,14 +35,47 @@ def normalize(text: str) -> str:
     return re.sub(r"(?<![\w.\[])(\d+\.?\d*(?:[eE][+-]?\d+)?)\s*(?![eE][+-]?\d)(?=[A-Za-z_(])", r"\1*", text)
 
 
+_TOKEN = re.compile(r"(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?|\w+|\s+|\*\*|//|[<>=!]=|.", re.S)
+
+
+def _long_sum(source: str) -> ast.AST:
+    """Parse a long sum term by term and join the terms as a balanced tree: Python limits how deeply expressions may nest."""
+    pieces, ops, depth, last = [[]], [], 0, ""  # pieces of text between the operators at the outermost level
+    for tok in _TOKEN.findall(source):
+        depth += (tok in "([") - (tok in ")]")
+        if depth == 0 and (tok in ("<=", ">=", "==", "<", ">") or (tok in ("+", "-") and last and (last[-1].isalnum() or last[-1] in "_.)]"))):
+            pieces.append([])
+            ops.append(tok)
+        else:
+            pieces[-1].append(tok)
+        last = tok if tok.strip() else last
+    sides, compare = [[]], []
+    for op, piece in zip(["+", *ops], pieces):
+        if op not in "+-":
+            sides.append([])
+            compare.append({"<=": ast.LtE, ">=": ast.GtE, "==": ast.Eq, "<": ast.Lt, ">": ast.Gt}[op]())
+        node = ast.parse("".join(piece).strip(), mode="eval").body
+        sides[-1].append(ast.UnaryOp(ast.USub(), node) if op == "-" else node)
+
+    def join(nodes):
+        while len(nodes) > 1:
+            nodes = [ast.BinOp(nodes[i], ast.Add(), nodes[i + 1]) if i + 1 < len(nodes) else nodes[i] for i in range(0, len(nodes), 2)]
+        return nodes[0]
+
+    body = [join(v) for v in sides]
+    return ast.fix_missing_locations(ast.Expression(ast.Compare(body[0], compare, body[1:]) if compare else body[0]))
+
+
 def parse(text: str) -> ast.AST:
     source = normalize(text).strip()
     if len(source) > 200_000:
         raise SpecError("Expression too long; use the matrix form instead.")
     try:
-        tree = ast.parse(source, mode="eval")
+        tree = _long_sum(source) if len(source) > 2000 else ast.parse(source, mode="eval")
     except SyntaxError as err:
         raise SpecError(f"Cannot parse expression {text!r}: {err.msg}.") from err
+    except (RecursionError, MemoryError) as err:
+        raise SpecError("The expression is nested too deeply; split it into parts.") from err
     for node in ast.walk(tree):
         if not isinstance(node, _NODES):
             raise SpecError(f"{type(node).__name__} is not allowed in expression {text!r}.")

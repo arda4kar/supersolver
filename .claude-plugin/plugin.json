@@ -1,7 +1,7 @@
 {
   "name": "supersolver",
   "displayName": "SuperSolver",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Routes industrial, computing and electrical engineering problems to the right algorithm: exact math, optimization, simulation, quality and reliability, economics, cloud capacity, circuits and control, forecasting, decisions and data analysis. Every answer is verified and labelled as proven, approximate or estimated.",
   "author": { "name": "Arda Akar", "url": "https://github.com/arda4kar" },
   "homepage": "https://github.com/arda4kar/supersolver",

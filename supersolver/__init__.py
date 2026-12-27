@@ -5,7 +5,7 @@ import re
 
 from .core import REGISTRY, Result, SpecError, plan, solve
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 __all__ = ["solve", "plan", "catalog", "find", "Result", "SpecError", "REGISTRY"]
 
 MODULES = ("analytic", "linear", "network", "combinatorial", "routing", "scheduling", "constraint", "queueing", "production",

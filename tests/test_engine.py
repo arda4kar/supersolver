@@ -92,6 +92,18 @@ def test_expression_syntax():
     assert expr.function("x^2 + min(x, 1)", ["x"])({"x": np.array([3.0])})[0] == 10
     long = " + ".join(f"{i} x{i}" for i in range(1, 5001))
     assert len(expr.linear(long).terms) == 5000
+    # long sums are parsed term by term and must mean the same as short ones
+    rng, names = np.random.default_rng(0), [f"x{i}" for i in range(9)]
+    parts = [f"{rng.choice(['+', '-'])} {rng.choice(['1e-3*', '2.5 ', '', '-', '(1 - 3)*'])}{rng.choice(names)}" for _ in range(900)]
+    text, point = "-x0 " + " ".join(parts), {n: float(v) for n, v in zip(names, rng.random(9))}
+    want = eval(text.replace("2.5 ", "2.5*"), {}, dict(point))
+    lin = expr.linear(text)
+    assert len(text) > 2000 and sum(c * point[n] for n, c in lin.terms.items()) + lin.const == pytest.approx(want)
+    assert expr.function(text, names)(point) == pytest.approx(want)
+    coefs, low, high = expr.linear_constraint(f"{text} >= x1 - 4")
+    assert (low, high) == (-4.0, np.inf) and coefs["x1"] == pytest.approx(lin.terms["x1"] - 1)
+    with pytest.raises(core.SpecError):
+        expr.linear(long + " +")
     for bad in ("x*y", "x^2", "x <"):
         with pytest.raises(core.SpecError):
             expr.linear(bad)
