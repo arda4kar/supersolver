@@ -1,0 +1,3 @@
+# optional: better and faster routing; the engine falls back to OR-Tools without them
+pyvrp>=0.11,<0.12
+numba>=0.60

@@ -1,0 +1,10 @@
+{
+  "comment": "Two products from one CSV: steady demand and intermittent spare parts.",
+  "type": "forecast",
+  "csv": "examples/demand.csv",
+  "date": "date",
+  "value": "demand",
+  "group": "product",
+  "horizon": 14,
+  "time_limit": 30
+}

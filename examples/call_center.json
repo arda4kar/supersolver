@@ -1,0 +1,9 @@
+{
+ "comment": "100 calls per hour, 3 minutes each: how many agents answer 80 % within 20 seconds?",
+ "type": "queue",
+ "arrival_rate": 100,
+ "service_time": 0.05,
+ "target_wait": 0.005556,
+ "service_level": 0.8,
+ "patience": 0.1
+}

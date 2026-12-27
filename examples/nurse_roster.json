@@ -1,0 +1,32 @@
+{
+ "comment": "Two weeks, eight nurses, three shifts.",
+ "type": "roster",
+ "employees": {
+  "nurse A": {},
+  "nurse B": {},
+  "nurse C": {
+   "off": [3, 4]
+  },
+  "nurse D": {},
+  "nurse E": {},
+  "nurse F": {},
+  "nurse G": {},
+  "nurse H": {
+   "skills": ["early", "late"]
+  }
+ },
+ "days": 14,
+ "shifts": ["early", "late", "night"],
+ "demand": {
+  "early": 2,
+  "late": 1,
+  "night": 1
+ },
+ "forbidden": [
+  ["night", "early"],
+  ["night", "late"],
+  ["late", "early"]
+ ],
+ "max_consecutive": 5,
+ "max_shifts": 8
+}

@@ -1,0 +1,49 @@
+{
+ "comment": "Place services on the cheapest mix of servers; the two database replicas must not share a machine.",
+ "type": "placement",
+ "workloads": {
+  "web": {
+   "cpu": 2,
+   "mem": 4,
+   "count": 6
+  },
+  "api": {
+   "cpu": 1,
+   "mem": 2,
+   "count": 8
+  },
+  "db-a": {
+   "cpu": 4,
+   "mem": 16
+  },
+  "db-b": {
+   "cpu": 4,
+   "mem": 16
+  },
+  "cache": {
+   "cpu": 1,
+   "mem": 8,
+   "count": 2
+  }
+ },
+ "nodes": {
+  "general": {
+   "cpu": 8,
+   "mem": 32,
+   "cost": 0.38
+  },
+  "compute": {
+   "cpu": 8,
+   "mem": 16,
+   "cost": 0.34
+  },
+  "memory": {
+   "cpu": 8,
+   "mem": 64,
+   "cost": 0.5
+  }
+ },
+ "apart": [
+  ["db-a", "db-b"]
+ ]
+}

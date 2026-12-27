@@ -1,0 +1,23 @@
+{
+  "comment": "Three products, two shared resources, a minimum contract, whole units.",
+  "type": "lp",
+  "sense": "max",
+  "objective": "45 table + 80 chair_set + 60 shelf",
+  "constraints": {
+    "wood": "5 table + 20 chair_set + 9 shelf <= 400",
+    "labor": "10 table + 15 chair_set + 8 shelf <= 450",
+    "contract": "table >= 10"
+  },
+  "variables": {
+    "table": {
+      "kind": "integer"
+    },
+    "chair_set": {
+      "kind": "integer"
+    },
+    "shelf": {
+      "kind": "integer",
+      "ub": 15
+    }
+  }
+}

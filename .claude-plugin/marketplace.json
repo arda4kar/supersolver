@@ -1,0 +1,12 @@
+{
+  "name": "supersolver",
+  "description": "Problem-solving plugin: optimization, scheduling, routing, forecasting and decision analysis.",
+  "owner": { "name": "Arda Akar" },
+  "plugins": [
+    {
+      "name": "supersolver",
+      "source": "./",
+      "description": "Picks the right algorithm for a problem, solves it, and verifies the answer."
+    }
+  ]
+}

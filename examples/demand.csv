@@ -1,0 +1,1457 @@
+date,product,demand
+2024-01-01,coffee,88
+2024-01-02,coffee,87
+2024-01-03,coffee,83
+2024-01-04,coffee,68
+2024-01-05,coffee,92
+2024-01-06,coffee,117
+2024-01-07,coffee,55
+2024-01-08,coffee,82
+2024-01-09,coffee,86
+2024-01-10,coffee,83
+2024-01-11,coffee,88
+2024-01-12,coffee,96
+2024-01-13,coffee,100
+2024-01-14,coffee,52
+2024-01-15,coffee,80
+2024-01-16,coffee,65
+2024-01-17,coffee,69
+2024-01-18,coffee,79
+2024-01-19,coffee,103
+2024-01-20,coffee,125
+2024-01-21,coffee,54
+2024-01-22,coffee,86
+2024-01-23,coffee,68
+2024-01-24,coffee,85
+2024-01-25,coffee,87
+2024-01-26,coffee,96
+2024-01-27,coffee,100
+2024-01-28,coffee,61
+2024-01-29,coffee,83
+2024-01-30,coffee,81
+2024-01-31,coffee,79
+2024-02-01,coffee,73
+2024-02-02,coffee,110
+2024-02-03,coffee,92
+2024-02-04,coffee,52
+2024-02-05,coffee,83
+2024-02-06,coffee,82
+2024-02-07,coffee,87
+2024-02-08,coffee,88
+2024-02-09,coffee,87
+2024-02-10,coffee,102
+2024-02-11,coffee,56
+2024-02-12,coffee,77
+2024-02-13,coffee,74
+2024-02-14,coffee,92
+2024-02-15,coffee,90
+2024-02-16,coffee,97
+2024-02-17,coffee,99
+2024-02-18,coffee,57
+2024-02-19,coffee,77
+2024-02-20,coffee,69
+2024-02-21,coffee,85
+2024-02-22,coffee,81
+2024-02-23,coffee,102
+2024-02-24,coffee,98
+2024-02-25,coffee,54
+2024-02-26,coffee,69
+2024-02-27,coffee,81
+2024-02-28,coffee,81
+2024-02-29,coffee,106
+2024-03-01,coffee,108
+2024-03-02,coffee,116
+2024-03-03,coffee,73
+2024-03-04,coffee,82
+2024-03-05,coffee,74
+2024-03-06,coffee,77
+2024-03-07,coffee,72
+2024-03-08,coffee,85
+2024-03-09,coffee,110
+2024-03-10,coffee,64
+2024-03-11,coffee,76
+2024-03-12,coffee,81
+2024-03-13,coffee,89
+2024-03-14,coffee,79
+2024-03-15,coffee,94
+2024-03-16,coffee,105
+2024-03-17,coffee,70
+2024-03-18,coffee,84
+2024-03-19,coffee,87
+2024-03-20,coffee,76
+2024-03-21,coffee,91
+2024-03-22,coffee,121
+2024-03-23,coffee,103
+2024-03-24,coffee,50
+2024-03-25,coffee,87
+2024-03-26,coffee,71
+2024-03-27,coffee,80
+2024-03-28,coffee,72
+2024-03-29,coffee,88
+2024-03-30,coffee,125
+2024-03-31,coffee,52
+2024-04-01,coffee,91
+2024-04-02,coffee,69
+2024-04-03,coffee,97
+2024-04-04,coffee,79
+2024-04-05,coffee,95
+2024-04-06,coffee,123
+2024-04-07,coffee,50
+2024-04-08,coffee,102
+2024-04-09,coffee,80
+2024-04-10,coffee,73
+2024-04-11,coffee,88
+2024-04-12,coffee,105
+2024-04-13,coffee,115
+2024-04-14,coffee,63
+2024-04-15,coffee,84
+2024-04-16,coffee,74
+2024-04-17,coffee,90
+2024-04-18,coffee,68
+2024-04-19,coffee,90
+2024-04-20,coffee,113
+2024-04-21,coffee,73
+2024-04-22,coffee,79
+2024-04-23,coffee,69
+2024-04-24,coffee,62
+2024-04-25,coffee,66
+2024-04-26,coffee,108
+2024-04-27,coffee,114
+2024-04-28,coffee,70
+2024-04-29,coffee,63
+2024-04-30,coffee,74
+2024-05-01,coffee,84
+2024-05-02,coffee,65
+2024-05-03,coffee,104
+2024-05-04,coffee,133
+2024-05-05,coffee,74
+2024-05-06,coffee,94
+2024-05-07,coffee,90
+2024-05-08,coffee,83
+2024-05-09,coffee,98
+2024-05-10,coffee,100
+2024-05-11,coffee,113
+2024-05-12,coffee,60
+2024-05-13,coffee,79
+2024-05-14,coffee,79
+2024-05-15,coffee,79
+2024-05-16,coffee,102
+2024-05-17,coffee,99
+2024-05-18,coffee,135
+2024-05-19,coffee,69
+2024-05-20,coffee,91
+2024-05-21,coffee,89
+2024-05-22,coffee,88
+2024-05-23,coffee,75
+2024-05-24,coffee,89
+2024-05-25,coffee,104
+2024-05-26,coffee,69
+2024-05-27,coffee,96
+2024-05-28,coffee,103
+2024-05-29,coffee,85
+2024-05-30,coffee,91
+2024-05-31,coffee,107
+2024-06-01,coffee,121
+2024-06-02,coffee,68
+2024-06-03,coffee,87
+2024-06-04,coffee,100
+2024-06-05,coffee,71
+2024-06-06,coffee,92
+2024-06-07,coffee,114
+2024-06-08,coffee,118
+2024-06-09,coffee,68
+2024-06-10,coffee,84
+2024-06-11,coffee,73
+2024-06-12,coffee,102
+2024-06-13,coffee,85
+2024-06-14,coffee,107
+2024-06-15,coffee,133
+2024-06-16,coffee,51
+2024-06-17,coffee,92
+2024-06-18,coffee,86
+2024-06-19,coffee,94
+2024-06-20,coffee,87
+2024-06-21,coffee,100
+2024-06-22,coffee,134
+2024-06-23,coffee,57
+2024-06-24,coffee,93
+2024-06-25,coffee,73
+2024-06-26,coffee,89
+2024-06-27,coffee,92
+2024-06-28,coffee,98
+2024-06-29,coffee,145
+2024-06-30,coffee,67
+2024-07-01,coffee,65
+2024-07-02,coffee,72
+2024-07-03,coffee,92
+2024-07-04,coffee,101
+2024-07-05,coffee,115
+2024-07-06,coffee,117
+2024-07-07,coffee,46
+2024-07-08,coffee,95
+2024-07-09,coffee,70
+2024-07-10,coffee,93
+2024-07-11,coffee,92
+2024-07-12,coffee,130
+2024-07-13,coffee,128
+2024-07-14,coffee,66
+2024-07-15,coffee,78
+2024-07-16,coffee,83
+2024-07-17,coffee,73
+2024-07-18,coffee,83
+2024-07-19,coffee,106
+2024-07-20,coffee,130
+2024-07-21,coffee,61
+2024-07-22,coffee,93
+2024-07-23,coffee,85
+2024-07-24,coffee,88
+2024-07-25,coffee,96
+2024-07-26,coffee,113
+2024-07-27,coffee,137
+2024-07-28,coffee,62
+2024-07-29,coffee,87
+2024-07-30,coffee,102
+2024-07-31,coffee,87
+2024-08-01,coffee,85
+2024-08-02,coffee,109
+2024-08-03,coffee,103
+2024-08-04,coffee,60
+2024-08-05,coffee,85
+2024-08-06,coffee,98
+2024-08-07,coffee,75
+2024-08-08,coffee,78
+2024-08-09,coffee,118
+2024-08-10,coffee,134
+2024-08-11,coffee,61
+2024-08-12,coffee,92
+2024-08-13,coffee,76
+2024-08-14,coffee,75
+2024-08-15,coffee,88
+2024-08-16,coffee,118
+2024-08-17,coffee,127
+2024-08-18,coffee,56
+2024-08-19,coffee,69
+2024-08-20,coffee,81
+2024-08-21,coffee,89
+2024-08-22,coffee,76
+2024-08-23,coffee,122
+2024-08-24,coffee,133
+2024-08-25,coffee,71
+2024-08-26,coffee,88
+2024-08-27,coffee,83
+2024-08-28,coffee,87
+2024-08-29,coffee,104
+2024-08-30,coffee,127
+2024-08-31,coffee,143
+2024-09-01,coffee,64
+2024-09-02,coffee,78
+2024-09-03,coffee,103
+2024-09-04,coffee,78
+2024-09-05,coffee,83
+2024-09-06,coffee,130
+2024-09-07,coffee,123
+2024-09-08,coffee,70
+2024-09-09,coffee,92
+2024-09-10,coffee,103
+2024-09-11,coffee,100
+2024-09-12,coffee,100
+2024-09-13,coffee,113
+2024-09-14,coffee,123
+2024-09-15,coffee,71
+2024-09-16,coffee,80
+2024-09-17,coffee,97
+2024-09-18,coffee,97
+2024-09-19,coffee,95
+2024-09-20,coffee,131
+2024-09-21,coffee,100
+2024-09-22,coffee,47
+2024-09-23,coffee,98
+2024-09-24,coffee,96
+2024-09-25,coffee,67
+2024-09-26,coffee,97
+2024-09-27,coffee,118
+2024-09-28,coffee,128
+2024-09-29,coffee,70
+2024-09-30,coffee,105
+2024-10-01,coffee,100
+2024-10-02,coffee,91
+2024-10-03,coffee,87
+2024-10-04,coffee,102
+2024-10-05,coffee,126
+2024-10-06,coffee,61
+2024-10-07,coffee,82
+2024-10-08,coffee,92
+2024-10-09,coffee,105
+2024-10-10,coffee,82
+2024-10-11,coffee,93
+2024-10-12,coffee,136
+2024-10-13,coffee,64
+2024-10-14,coffee,102
+2024-10-15,coffee,83
+2024-10-16,coffee,82
+2024-10-17,coffee,110
+2024-10-18,coffee,121
+2024-10-19,coffee,138
+2024-10-20,coffee,60
+2024-10-21,coffee,88
+2024-10-22,coffee,99
+2024-10-23,coffee,88
+2024-10-24,coffee,104
+2024-10-25,coffee,116
+2024-10-26,coffee,133
+2024-10-27,coffee,54
+2024-10-28,coffee,87
+2024-10-29,coffee,89
+2024-10-30,coffee,85
+2024-10-31,coffee,81
+2024-11-01,coffee,93
+2024-11-02,coffee,123
+2024-11-03,coffee,64
+2024-11-04,coffee,108
+2024-11-05,coffee,91
+2024-11-06,coffee,86
+2024-11-07,coffee,104
+2024-11-08,coffee,107
+2024-11-09,coffee,125
+2024-11-10,coffee,71
+2024-11-11,coffee,91
+2024-11-12,coffee,69
+2024-11-13,coffee,97
+2024-11-14,coffee,73
+2024-11-15,coffee,133
+2024-11-16,coffee,123
+2024-11-17,coffee,55
+2024-11-18,coffee,88
+2024-11-19,coffee,94
+2024-11-20,coffee,95
+2024-11-21,coffee,89
+2024-11-22,coffee,114
+2024-11-23,coffee,147
+2024-11-24,coffee,75
+2024-11-25,coffee,88
+2024-11-26,coffee,86
+2024-11-27,coffee,98
+2024-11-28,coffee,104
+2024-11-29,coffee,131
+2024-11-30,coffee,120
+2024-12-01,coffee,72
+2024-12-02,coffee,84
+2024-12-03,coffee,105
+2024-12-04,coffee,95
+2024-12-05,coffee,75
+2024-12-06,coffee,110
+2024-12-07,coffee,149
+2024-12-08,coffee,70
+2024-12-09,coffee,110
+2024-12-10,coffee,95
+2024-12-11,coffee,89
+2024-12-12,coffee,104
+2024-12-13,coffee,114
+2024-12-14,coffee,137
+2024-12-15,coffee,66
+2024-12-16,coffee,87
+2024-12-17,coffee,84
+2024-12-18,coffee,89
+2024-12-19,coffee,105
+2024-12-20,coffee,127
+2024-12-21,coffee,152
+2024-12-22,coffee,56
+2024-12-23,coffee,105
+2024-12-24,coffee,99
+2024-12-25,coffee,90
+2024-12-26,coffee,101
+2024-12-27,coffee,115
+2024-12-28,coffee,160
+2024-12-29,coffee,60
+2024-12-30,coffee,95
+2024-12-31,coffee,82
+2025-01-01,coffee,89
+2025-01-02,coffee,90
+2025-01-03,coffee,111
+2025-01-04,coffee,126
+2025-01-05,coffee,68
+2025-01-06,coffee,75
+2025-01-07,coffee,93
+2025-01-08,coffee,86
+2025-01-09,coffee,80
+2025-01-10,coffee,112
+2025-01-11,coffee,120
+2025-01-12,coffee,72
+2025-01-13,coffee,88
+2025-01-14,coffee,83
+2025-01-15,coffee,96
+2025-01-16,coffee,93
+2025-01-17,coffee,116
+2025-01-18,coffee,149
+2025-01-19,coffee,86
+2025-01-20,coffee,114
+2025-01-21,coffee,87
+2025-01-22,coffee,84
+2025-01-23,coffee,98
+2025-01-24,coffee,126
+2025-01-25,coffee,155
+2025-01-26,coffee,70
+2025-01-27,coffee,92
+2025-01-28,coffee,114
+2025-01-29,coffee,103
+2025-01-30,coffee,99
+2025-01-31,coffee,121
+2025-02-01,coffee,124
+2025-02-02,coffee,89
+2025-02-03,coffee,123
+2025-02-04,coffee,96
+2025-02-05,coffee,88
+2025-02-06,coffee,95
+2025-02-07,coffee,119
+2025-02-08,coffee,141
+2025-02-09,coffee,76
+2025-02-10,coffee,96
+2025-02-11,coffee,91
+2025-02-12,coffee,99
+2025-02-13,coffee,110
+2025-02-14,coffee,140
+2025-02-15,coffee,146
+2025-02-16,coffee,54
+2025-02-17,coffee,87
+2025-02-18,coffee,99
+2025-02-19,coffee,113
+2025-02-20,coffee,108
+2025-02-21,coffee,126
+2025-02-22,coffee,140
+2025-02-23,coffee,67
+2025-02-24,coffee,106
+2025-02-25,coffee,110
+2025-02-26,coffee,101
+2025-02-27,coffee,123
+2025-02-28,coffee,129
+2025-03-01,coffee,144
+2025-03-02,coffee,71
+2025-03-03,coffee,99
+2025-03-04,coffee,92
+2025-03-05,coffee,95
+2025-03-06,coffee,85
+2025-03-07,coffee,127
+2025-03-08,coffee,131
+2025-03-09,coffee,82
+2025-03-10,coffee,107
+2025-03-11,coffee,90
+2025-03-12,coffee,90
+2025-03-13,coffee,118
+2025-03-14,coffee,124
+2025-03-15,coffee,171
+2025-03-16,coffee,65
+2025-03-17,coffee,97
+2025-03-18,coffee,94
+2025-03-19,coffee,110
+2025-03-20,coffee,100
+2025-03-21,coffee,136
+2025-03-22,coffee,145
+2025-03-23,coffee,75
+2025-03-24,coffee,120
+2025-03-25,coffee,105
+2025-03-26,coffee,97
+2025-03-27,coffee,94
+2025-03-28,coffee,116
+2025-03-29,coffee,147
+2025-03-30,coffee,64
+2025-03-31,coffee,115
+2025-04-01,coffee,107
+2025-04-02,coffee,85
+2025-04-03,coffee,89
+2025-04-04,coffee,110
+2025-04-05,coffee,148
+2025-04-06,coffee,61
+2025-04-07,coffee,96
+2025-04-08,coffee,103
+2025-04-09,coffee,109
+2025-04-10,coffee,101
+2025-04-11,coffee,124
+2025-04-12,coffee,126
+2025-04-13,coffee,71
+2025-04-14,coffee,81
+2025-04-15,coffee,94
+2025-04-16,coffee,109
+2025-04-17,coffee,101
+2025-04-18,coffee,133
+2025-04-19,coffee,145
+2025-04-20,coffee,62
+2025-04-21,coffee,88
+2025-04-22,coffee,100
+2025-04-23,coffee,77
+2025-04-24,coffee,102
+2025-04-25,coffee,137
+2025-04-26,coffee,131
+2025-04-27,coffee,82
+2025-04-28,coffee,115
+2025-04-29,coffee,96
+2025-04-30,coffee,92
+2025-05-01,coffee,104
+2025-05-02,coffee,124
+2025-05-03,coffee,135
+2025-05-04,coffee,80
+2025-05-05,coffee,87
+2025-05-06,coffee,89
+2025-05-07,coffee,87
+2025-05-08,coffee,103
+2025-05-09,coffee,140
+2025-05-10,coffee,136
+2025-05-11,coffee,68
+2025-05-12,coffee,107
+2025-05-13,coffee,110
+2025-05-14,coffee,66
+2025-05-15,coffee,108
+2025-05-16,coffee,118
+2025-05-17,coffee,157
+2025-05-18,coffee,75
+2025-05-19,coffee,98
+2025-05-20,coffee,94
+2025-05-21,coffee,105
+2025-05-22,coffee,120
+2025-05-23,coffee,125
+2025-05-24,coffee,171
+2025-05-25,coffee,66
+2025-05-26,coffee,95
+2025-05-27,coffee,91
+2025-05-28,coffee,91
+2025-05-29,coffee,95
+2025-05-30,coffee,141
+2025-05-31,coffee,143
+2025-06-01,coffee,70
+2025-06-02,coffee,109
+2025-06-03,coffee,85
+2025-06-04,coffee,87
+2025-06-05,coffee,92
+2025-06-06,coffee,136
+2025-06-07,coffee,119
+2025-06-08,coffee,70
+2025-06-09,coffee,108
+2025-06-10,coffee,101
+2025-06-11,coffee,98
+2025-06-12,coffee,93
+2025-06-13,coffee,116
+2025-06-14,coffee,165
+2025-06-15,coffee,71
+2025-06-16,coffee,104
+2025-06-17,coffee,119
+2025-06-18,coffee,98
+2025-06-19,coffee,105
+2025-06-20,coffee,127
+2025-06-21,coffee,151
+2025-06-22,coffee,71
+2025-06-23,coffee,91
+2025-06-24,coffee,108
+2025-06-25,coffee,92
+2025-06-26,coffee,115
+2025-06-27,coffee,132
+2025-06-28,coffee,146
+2025-06-29,coffee,77
+2025-06-30,coffee,109
+2025-07-01,coffee,109
+2025-07-02,coffee,102
+2025-07-03,coffee,102
+2025-07-04,coffee,125
+2025-07-05,coffee,142
+2025-07-06,coffee,83
+2025-07-07,coffee,109
+2025-07-08,coffee,92
+2025-07-09,coffee,116
+2025-07-10,coffee,92
+2025-07-11,coffee,129
+2025-07-12,coffee,148
+2025-07-13,coffee,73
+2025-07-14,coffee,101
+2025-07-15,coffee,116
+2025-07-16,coffee,103
+2025-07-17,coffee,114
+2025-07-18,coffee,135
+2025-07-19,coffee,156
+2025-07-20,coffee,75
+2025-07-21,coffee,99
+2025-07-22,coffee,93
+2025-07-23,coffee,100
+2025-07-24,coffee,144
+2025-07-25,coffee,135
+2025-07-26,coffee,157
+2025-07-27,coffee,74
+2025-07-28,coffee,135
+2025-07-29,coffee,110
+2025-07-30,coffee,119
+2025-07-31,coffee,129
+2025-08-01,coffee,115
+2025-08-02,coffee,166
+2025-08-03,coffee,77
+2025-08-04,coffee,111
+2025-08-05,coffee,102
+2025-08-06,coffee,134
+2025-08-07,coffee,99
+2025-08-08,coffee,163
+2025-08-09,coffee,169
+2025-08-10,coffee,65
+2025-08-11,coffee,111
+2025-08-12,coffee,110
+2025-08-13,coffee,103
+2025-08-14,coffee,105
+2025-08-15,coffee,113
+2025-08-16,coffee,164
+2025-08-17,coffee,93
+2025-08-18,coffee,80
+2025-08-19,coffee,95
+2025-08-20,coffee,96
+2025-08-21,coffee,98
+2025-08-22,coffee,121
+2025-08-23,coffee,174
+2025-08-24,coffee,80
+2025-08-25,coffee,120
+2025-08-26,coffee,100
+2025-08-27,coffee,96
+2025-08-28,coffee,133
+2025-08-29,coffee,142
+2025-08-30,coffee,142
+2025-08-31,coffee,81
+2025-09-01,coffee,108
+2025-09-02,coffee,112
+2025-09-03,coffee,125
+2025-09-04,coffee,95
+2025-09-05,coffee,133
+2025-09-06,coffee,154
+2025-09-07,coffee,75
+2025-09-08,coffee,114
+2025-09-09,coffee,109
+2025-09-10,coffee,121
+2025-09-11,coffee,90
+2025-09-12,coffee,138
+2025-09-13,coffee,153
+2025-09-14,coffee,89
+2025-09-15,coffee,106
+2025-09-16,coffee,102
+2025-09-17,coffee,116
+2025-09-18,coffee,119
+2025-09-19,coffee,123
+2025-09-20,coffee,140
+2025-09-21,coffee,81
+2025-09-22,coffee,127
+2025-09-23,coffee,94
+2025-09-24,coffee,99
+2025-09-25,coffee,126
+2025-09-26,coffee,141
+2025-09-27,coffee,151
+2025-09-28,coffee,67
+2025-09-29,coffee,106
+2025-09-30,coffee,108
+2025-10-01,coffee,87
+2025-10-02,coffee,121
+2025-10-03,coffee,146
+2025-10-04,coffee,170
+2025-10-05,coffee,75
+2025-10-06,coffee,111
+2025-10-07,coffee,98
+2025-10-08,coffee,101
+2025-10-09,coffee,98
+2025-10-10,coffee,128
+2025-10-11,coffee,147
+2025-10-12,coffee,95
+2025-10-13,coffee,117
+2025-10-14,coffee,117
+2025-10-15,coffee,89
+2025-10-16,coffee,112
+2025-10-17,coffee,132
+2025-10-18,coffee,160
+2025-10-19,coffee,66
+2025-10-20,coffee,128
+2025-10-21,coffee,104
+2025-10-22,coffee,110
+2025-10-23,coffee,108
+2025-10-24,coffee,128
+2025-10-25,coffee,146
+2025-10-26,coffee,99
+2025-10-27,coffee,125
+2025-10-28,coffee,97
+2025-10-29,coffee,118
+2025-10-30,coffee,131
+2025-10-31,coffee,142
+2025-11-01,coffee,148
+2025-11-02,coffee,104
+2025-11-03,coffee,111
+2025-11-04,coffee,100
+2025-11-05,coffee,117
+2025-11-06,coffee,126
+2025-11-07,coffee,126
+2025-11-08,coffee,172
+2025-11-09,coffee,77
+2025-11-10,coffee,110
+2025-11-11,coffee,98
+2025-11-12,coffee,108
+2025-11-13,coffee,119
+2025-11-14,coffee,134
+2025-11-15,coffee,150
+2025-11-16,coffee,87
+2025-11-17,coffee,113
+2025-11-18,coffee,98
+2025-11-19,coffee,102
+2025-11-20,coffee,131
+2025-11-21,coffee,129
+2025-11-22,coffee,151
+2025-11-23,coffee,99
+2025-11-24,coffee,105
+2025-11-25,coffee,106
+2025-11-26,coffee,97
+2025-11-27,coffee,124
+2025-11-28,coffee,158
+2025-11-29,coffee,176
+2025-11-30,coffee,75
+2025-12-01,coffee,124
+2025-12-02,coffee,117
+2025-12-03,coffee,123
+2025-12-04,coffee,123
+2025-12-05,coffee,147
+2025-12-06,coffee,144
+2025-12-07,coffee,81
+2025-12-08,coffee,118
+2025-12-09,coffee,101
+2025-12-10,coffee,115
+2025-12-11,coffee,105
+2025-12-12,coffee,133
+2025-12-13,coffee,142
+2025-12-14,coffee,93
+2025-12-15,coffee,125
+2025-12-16,coffee,104
+2025-12-17,coffee,105
+2025-12-18,coffee,121
+2025-12-19,coffee,147
+2025-12-20,coffee,162
+2025-12-21,coffee,77
+2025-12-22,coffee,139
+2025-12-23,coffee,118
+2025-12-24,coffee,124
+2025-12-25,coffee,131
+2025-12-26,coffee,140
+2025-12-27,coffee,153
+2025-12-28,coffee,87
+2024-01-01,spare part,0
+2024-01-02,spare part,0
+2024-01-03,spare part,0
+2024-01-04,spare part,0
+2024-01-05,spare part,0
+2024-01-06,spare part,0
+2024-01-07,spare part,0
+2024-01-08,spare part,0
+2024-01-09,spare part,0
+2024-01-10,spare part,0
+2024-01-11,spare part,5
+2024-01-12,spare part,0
+2024-01-13,spare part,0
+2024-01-14,spare part,0
+2024-01-15,spare part,0
+2024-01-16,spare part,0
+2024-01-17,spare part,0
+2024-01-18,spare part,1
+2024-01-19,spare part,2
+2024-01-20,spare part,2
+2024-01-21,spare part,0
+2024-01-22,spare part,5
+2024-01-23,spare part,5
+2024-01-24,spare part,0
+2024-01-25,spare part,0
+2024-01-26,spare part,0
+2024-01-27,spare part,0
+2024-01-28,spare part,0
+2024-01-29,spare part,0
+2024-01-30,spare part,0
+2024-01-31,spare part,0
+2024-02-01,spare part,0
+2024-02-02,spare part,0
+2024-02-03,spare part,0
+2024-02-04,spare part,0
+2024-02-05,spare part,0
+2024-02-06,spare part,0
+2024-02-07,spare part,0
+2024-02-08,spare part,0
+2024-02-09,spare part,0
+2024-02-10,spare part,0
+2024-02-11,spare part,0
+2024-02-12,spare part,0
+2024-02-13,spare part,3
+2024-02-14,spare part,0
+2024-02-15,spare part,0
+2024-02-16,spare part,0
+2024-02-17,spare part,0
+2024-02-18,spare part,0
+2024-02-19,spare part,0
+2024-02-20,spare part,0
+2024-02-21,spare part,0
+2024-02-22,spare part,0
+2024-02-23,spare part,0
+2024-02-24,spare part,0
+2024-02-25,spare part,0
+2024-02-26,spare part,4
+2024-02-27,spare part,0
+2024-02-28,spare part,0
+2024-02-29,spare part,0
+2024-03-01,spare part,4
+2024-03-02,spare part,0
+2024-03-03,spare part,0
+2024-03-04,spare part,1
+2024-03-05,spare part,0
+2024-03-06,spare part,0
+2024-03-07,spare part,0
+2024-03-08,spare part,0
+2024-03-09,spare part,0
+2024-03-10,spare part,0
+2024-03-11,spare part,0
+2024-03-12,spare part,0
+2024-03-13,spare part,0
+2024-03-14,spare part,0
+2024-03-15,spare part,0
+2024-03-16,spare part,0
+2024-03-17,spare part,0
+2024-03-18,spare part,0
+2024-03-19,spare part,0
+2024-03-20,spare part,1
+2024-03-21,spare part,0
+2024-03-22,spare part,0
+2024-03-23,spare part,0
+2024-03-24,spare part,0
+2024-03-25,spare part,0
+2024-03-26,spare part,0
+2024-03-27,spare part,0
+2024-03-28,spare part,0
+2024-03-29,spare part,0
+2024-03-30,spare part,3
+2024-03-31,spare part,5
+2024-04-01,spare part,0
+2024-04-02,spare part,0
+2024-04-03,spare part,0
+2024-04-04,spare part,2
+2024-04-05,spare part,0
+2024-04-06,spare part,0
+2024-04-07,spare part,0
+2024-04-08,spare part,0
+2024-04-09,spare part,0
+2024-04-10,spare part,0
+2024-04-11,spare part,0
+2024-04-12,spare part,0
+2024-04-13,spare part,0
+2024-04-14,spare part,0
+2024-04-15,spare part,0
+2024-04-16,spare part,0
+2024-04-17,spare part,0
+2024-04-18,spare part,0
+2024-04-19,spare part,0
+2024-04-20,spare part,0
+2024-04-21,spare part,0
+2024-04-22,spare part,0
+2024-04-23,spare part,0
+2024-04-24,spare part,0
+2024-04-25,spare part,0
+2024-04-26,spare part,0
+2024-04-27,spare part,0
+2024-04-28,spare part,0
+2024-04-29,spare part,0
+2024-04-30,spare part,0
+2024-05-01,spare part,0
+2024-05-02,spare part,0
+2024-05-03,spare part,0
+2024-05-04,spare part,0
+2024-05-05,spare part,0
+2024-05-06,spare part,0
+2024-05-07,spare part,0
+2024-05-08,spare part,0
+2024-05-09,spare part,0
+2024-05-10,spare part,0
+2024-05-11,spare part,0
+2024-05-12,spare part,0
+2024-05-13,spare part,0
+2024-05-14,spare part,0
+2024-05-15,spare part,0
+2024-05-16,spare part,0
+2024-05-17,spare part,0
+2024-05-18,spare part,0
+2024-05-19,spare part,0
+2024-05-20,spare part,1
+2024-05-21,spare part,0
+2024-05-22,spare part,0
+2024-05-23,spare part,0
+2024-05-24,spare part,0
+2024-05-25,spare part,0
+2024-05-26,spare part,0
+2024-05-27,spare part,1
+2024-05-28,spare part,0
+2024-05-29,spare part,0
+2024-05-30,spare part,0
+2024-05-31,spare part,0
+2024-06-01,spare part,3
+2024-06-02,spare part,3
+2024-06-03,spare part,0
+2024-06-04,spare part,3
+2024-06-05,spare part,0
+2024-06-06,spare part,0
+2024-06-07,spare part,0
+2024-06-08,spare part,0
+2024-06-09,spare part,0
+2024-06-10,spare part,2
+2024-06-11,spare part,0
+2024-06-12,spare part,0
+2024-06-13,spare part,5
+2024-06-14,spare part,0
+2024-06-15,spare part,0
+2024-06-16,spare part,0
+2024-06-17,spare part,0
+2024-06-18,spare part,0
+2024-06-19,spare part,0
+2024-06-20,spare part,0
+2024-06-21,spare part,0
+2024-06-22,spare part,0
+2024-06-23,spare part,0
+2024-06-24,spare part,0
+2024-06-25,spare part,0
+2024-06-26,spare part,0
+2024-06-27,spare part,0
+2024-06-28,spare part,3
+2024-06-29,spare part,0
+2024-06-30,spare part,0
+2024-07-01,spare part,2
+2024-07-02,spare part,0
+2024-07-03,spare part,0
+2024-07-04,spare part,0
+2024-07-05,spare part,0
+2024-07-06,spare part,0
+2024-07-07,spare part,0
+2024-07-08,spare part,4
+2024-07-09,spare part,0
+2024-07-10,spare part,0
+2024-07-11,spare part,0
+2024-07-12,spare part,1
+2024-07-13,spare part,0
+2024-07-14,spare part,0
+2024-07-15,spare part,0
+2024-07-16,spare part,0
+2024-07-17,spare part,0
+2024-07-18,spare part,0
+2024-07-19,spare part,0
+2024-07-20,spare part,0
+2024-07-21,spare part,1
+2024-07-22,spare part,0
+2024-07-23,spare part,0
+2024-07-24,spare part,4
+2024-07-25,spare part,0
+2024-07-26,spare part,0
+2024-07-27,spare part,0
+2024-07-28,spare part,0
+2024-07-29,spare part,0
+2024-07-30,spare part,5
+2024-07-31,spare part,0
+2024-08-01,spare part,0
+2024-08-02,spare part,0
+2024-08-03,spare part,0
+2024-08-04,spare part,0
+2024-08-05,spare part,0
+2024-08-06,spare part,0
+2024-08-07,spare part,1
+2024-08-08,spare part,0
+2024-08-09,spare part,0
+2024-08-10,spare part,0
+2024-08-11,spare part,0
+2024-08-12,spare part,0
+2024-08-13,spare part,0
+2024-08-14,spare part,0
+2024-08-15,spare part,0
+2024-08-16,spare part,0
+2024-08-17,spare part,0
+2024-08-18,spare part,0
+2024-08-19,spare part,0
+2024-08-20,spare part,0
+2024-08-21,spare part,0
+2024-08-22,spare part,0
+2024-08-23,spare part,0
+2024-08-24,spare part,0
+2024-08-25,spare part,0
+2024-08-26,spare part,0
+2024-08-27,spare part,0
+2024-08-28,spare part,0
+2024-08-29,spare part,0
+2024-08-30,spare part,0
+2024-08-31,spare part,0
+2024-09-01,spare part,3
+2024-09-02,spare part,0
+2024-09-03,spare part,0
+2024-09-04,spare part,3
+2024-09-05,spare part,0
+2024-09-06,spare part,0
+2024-09-07,spare part,0
+2024-09-08,spare part,0
+2024-09-09,spare part,0
+2024-09-10,spare part,0
+2024-09-11,spare part,0
+2024-09-12,spare part,0
+2024-09-13,spare part,0
+2024-09-14,spare part,0
+2024-09-15,spare part,4
+2024-09-16,spare part,0
+2024-09-17,spare part,0
+2024-09-18,spare part,1
+2024-09-19,spare part,0
+2024-09-20,spare part,0
+2024-09-21,spare part,3
+2024-09-22,spare part,0
+2024-09-23,spare part,5
+2024-09-24,spare part,0
+2024-09-25,spare part,0
+2024-09-26,spare part,0
+2024-09-27,spare part,0
+2024-09-28,spare part,2
+2024-09-29,spare part,0
+2024-09-30,spare part,0
+2024-10-01,spare part,0
+2024-10-02,spare part,5
+2024-10-03,spare part,3
+2024-10-04,spare part,0
+2024-10-05,spare part,0
+2024-10-06,spare part,0
+2024-10-07,spare part,0
+2024-10-08,spare part,0
+2024-10-09,spare part,0
+2024-10-10,spare part,0
+2024-10-11,spare part,2
+2024-10-12,spare part,0
+2024-10-13,spare part,0
+2024-10-14,spare part,0
+2024-10-15,spare part,3
+2024-10-16,spare part,0
+2024-10-17,spare part,0
+2024-10-18,spare part,5
+2024-10-19,spare part,0
+2024-10-20,spare part,0
+2024-10-21,spare part,0
+2024-10-22,spare part,0
+2024-10-23,spare part,0
+2024-10-24,spare part,0
+2024-10-25,spare part,0
+2024-10-26,spare part,5
+2024-10-27,spare part,0
+2024-10-28,spare part,0
+2024-10-29,spare part,1
+2024-10-30,spare part,0
+2024-10-31,spare part,0
+2024-11-01,spare part,3
+2024-11-02,spare part,0
+2024-11-03,spare part,0
+2024-11-04,spare part,0
+2024-11-05,spare part,0
+2024-11-06,spare part,0
+2024-11-07,spare part,0
+2024-11-08,spare part,5
+2024-11-09,spare part,1
+2024-11-10,spare part,0
+2024-11-11,spare part,0
+2024-11-12,spare part,0
+2024-11-13,spare part,5
+2024-11-14,spare part,0
+2024-11-15,spare part,0
+2024-11-16,spare part,0
+2024-11-17,spare part,0
+2024-11-18,spare part,0
+2024-11-19,spare part,0
+2024-11-20,spare part,0
+2024-11-21,spare part,0
+2024-11-22,spare part,0
+2024-11-23,spare part,0
+2024-11-24,spare part,0
+2024-11-25,spare part,0
+2024-11-26,spare part,0
+2024-11-27,spare part,0
+2024-11-28,spare part,0
+2024-11-29,spare part,4
+2024-11-30,spare part,0
+2024-12-01,spare part,0
+2024-12-02,spare part,0
+2024-12-03,spare part,0
+2024-12-04,spare part,0
+2024-12-05,spare part,0
+2024-12-06,spare part,0
+2024-12-07,spare part,0
+2024-12-08,spare part,0
+2024-12-09,spare part,0
+2024-12-10,spare part,0
+2024-12-11,spare part,0
+2024-12-12,spare part,0
+2024-12-13,spare part,0
+2024-12-14,spare part,0
+2024-12-15,spare part,0
+2024-12-16,spare part,1
+2024-12-17,spare part,0
+2024-12-18,spare part,1
+2024-12-19,spare part,0
+2024-12-20,spare part,0
+2024-12-21,spare part,3
+2024-12-22,spare part,0
+2024-12-23,spare part,0
+2024-12-24,spare part,0
+2024-12-25,spare part,0
+2024-12-26,spare part,0
+2024-12-27,spare part,0
+2024-12-28,spare part,0
+2024-12-29,spare part,0
+2024-12-30,spare part,0
+2024-12-31,spare part,0
+2025-01-01,spare part,0
+2025-01-02,spare part,0
+2025-01-03,spare part,3
+2025-01-04,spare part,0
+2025-01-05,spare part,0
+2025-01-06,spare part,2
+2025-01-07,spare part,2
+2025-01-08,spare part,0
+2025-01-09,spare part,0
+2025-01-10,spare part,2
+2025-01-11,spare part,0
+2025-01-12,spare part,0
+2025-01-13,spare part,0
+2025-01-14,spare part,0
+2025-01-15,spare part,0
+2025-01-16,spare part,0
+2025-01-17,spare part,3
+2025-01-18,spare part,5
+2025-01-19,spare part,0
+2025-01-20,spare part,0
+2025-01-21,spare part,0
+2025-01-22,spare part,0
+2025-01-23,spare part,0
+2025-01-24,spare part,0
+2025-01-25,spare part,0
+2025-01-26,spare part,0
+2025-01-27,spare part,0
+2025-01-28,spare part,0
+2025-01-29,spare part,0
+2025-01-30,spare part,0
+2025-01-31,spare part,0
+2025-02-01,spare part,0
+2025-02-02,spare part,0
+2025-02-03,spare part,0
+2025-02-04,spare part,2
+2025-02-05,spare part,0
+2025-02-06,spare part,0
+2025-02-07,spare part,3
+2025-02-08,spare part,0
+2025-02-09,spare part,3
+2025-02-10,spare part,0
+2025-02-11,spare part,0
+2025-02-12,spare part,0
+2025-02-13,spare part,0
+2025-02-14,spare part,1
+2025-02-15,spare part,0
+2025-02-16,spare part,0
+2025-02-17,spare part,5
+2025-02-18,spare part,0
+2025-02-19,spare part,0
+2025-02-20,spare part,0
+2025-02-21,spare part,0
+2025-02-22,spare part,0
+2025-02-23,spare part,0
+2025-02-24,spare part,0
+2025-02-25,spare part,0
+2025-02-26,spare part,0
+2025-02-27,spare part,0
+2025-02-28,spare part,0
+2025-03-01,spare part,0
+2025-03-02,spare part,0
+2025-03-03,spare part,0
+2025-03-04,spare part,0
+2025-03-05,spare part,0
+2025-03-06,spare part,0
+2025-03-07,spare part,0
+2025-03-08,spare part,0
+2025-03-09,spare part,0
+2025-03-10,spare part,0
+2025-03-11,spare part,0
+2025-03-12,spare part,0
+2025-03-13,spare part,5
+2025-03-14,spare part,0
+2025-03-15,spare part,0
+2025-03-16,spare part,0
+2025-03-17,spare part,0
+2025-03-18,spare part,0
+2025-03-19,spare part,0
+2025-03-20,spare part,5
+2025-03-21,spare part,0
+2025-03-22,spare part,0
+2025-03-23,spare part,1
+2025-03-24,spare part,0
+2025-03-25,spare part,0
+2025-03-26,spare part,5
+2025-03-27,spare part,0
+2025-03-28,spare part,0
+2025-03-29,spare part,0
+2025-03-30,spare part,4
+2025-03-31,spare part,0
+2025-04-01,spare part,0
+2025-04-02,spare part,0
+2025-04-03,spare part,0
+2025-04-04,spare part,0
+2025-04-05,spare part,0
+2025-04-06,spare part,0
+2025-04-07,spare part,0
+2025-04-08,spare part,3
+2025-04-09,spare part,0
+2025-04-10,spare part,0
+2025-04-11,spare part,0
+2025-04-12,spare part,0
+2025-04-13,spare part,0
+2025-04-14,spare part,1
+2025-04-15,spare part,3
+2025-04-16,spare part,0
+2025-04-17,spare part,0
+2025-04-18,spare part,0
+2025-04-19,spare part,0
+2025-04-20,spare part,0
+2025-04-21,spare part,0
+2025-04-22,spare part,0
+2025-04-23,spare part,0
+2025-04-24,spare part,0
+2025-04-25,spare part,0
+2025-04-26,spare part,5
+2025-04-27,spare part,5
+2025-04-28,spare part,0
+2025-04-29,spare part,0
+2025-04-30,spare part,0
+2025-05-01,spare part,3
+2025-05-02,spare part,0
+2025-05-03,spare part,0
+2025-05-04,spare part,0
+2025-05-05,spare part,3
+2025-05-06,spare part,0
+2025-05-07,spare part,0
+2025-05-08,spare part,0
+2025-05-09,spare part,0
+2025-05-10,spare part,5
+2025-05-11,spare part,0
+2025-05-12,spare part,0
+2025-05-13,spare part,0
+2025-05-14,spare part,0
+2025-05-15,spare part,0
+2025-05-16,spare part,0
+2025-05-17,spare part,0
+2025-05-18,spare part,0
+2025-05-19,spare part,0
+2025-05-20,spare part,0
+2025-05-21,spare part,0
+2025-05-22,spare part,0
+2025-05-23,spare part,0
+2025-05-24,spare part,0
+2025-05-25,spare part,0
+2025-05-26,spare part,0
+2025-05-27,spare part,5
+2025-05-28,spare part,0
+2025-05-29,spare part,0
+2025-05-30,spare part,0
+2025-05-31,spare part,0
+2025-06-01,spare part,3
+2025-06-02,spare part,0
+2025-06-03,spare part,2
+2025-06-04,spare part,0
+2025-06-05,spare part,0
+2025-06-06,spare part,0
+2025-06-07,spare part,0
+2025-06-08,spare part,0
+2025-06-09,spare part,0
+2025-06-10,spare part,0
+2025-06-11,spare part,0
+2025-06-12,spare part,0
+2025-06-13,spare part,4
+2025-06-14,spare part,0
+2025-06-15,spare part,0
+2025-06-16,spare part,0
+2025-06-17,spare part,0
+2025-06-18,spare part,0
+2025-06-19,spare part,0
+2025-06-20,spare part,0
+2025-06-21,spare part,0
+2025-06-22,spare part,0
+2025-06-23,spare part,4
+2025-06-24,spare part,0
+2025-06-25,spare part,0
+2025-06-26,spare part,0
+2025-06-27,spare part,0
+2025-06-28,spare part,0
+2025-06-29,spare part,0
+2025-06-30,spare part,0
+2025-07-01,spare part,0
+2025-07-02,spare part,0
+2025-07-03,spare part,3
+2025-07-04,spare part,0
+2025-07-05,spare part,1
+2025-07-06,spare part,5
+2025-07-07,spare part,0
+2025-07-08,spare part,0
+2025-07-09,spare part,0
+2025-07-10,spare part,0
+2025-07-11,spare part,0
+2025-07-12,spare part,0
+2025-07-13,spare part,0
+2025-07-14,spare part,0
+2025-07-15,spare part,0
+2025-07-16,spare part,0
+2025-07-17,spare part,0
+2025-07-18,spare part,0
+2025-07-19,spare part,5
+2025-07-20,spare part,0
+2025-07-21,spare part,0
+2025-07-22,spare part,0
+2025-07-23,spare part,0
+2025-07-24,spare part,0
+2025-07-25,spare part,0
+2025-07-26,spare part,0
+2025-07-27,spare part,0
+2025-07-28,spare part,4
+2025-07-29,spare part,5
+2025-07-30,spare part,0
+2025-07-31,spare part,1
+2025-08-01,spare part,0
+2025-08-02,spare part,0
+2025-08-03,spare part,0
+2025-08-04,spare part,0
+2025-08-05,spare part,0
+2025-08-06,spare part,0
+2025-08-07,spare part,0
+2025-08-08,spare part,0
+2025-08-09,spare part,0
+2025-08-10,spare part,4
+2025-08-11,spare part,0
+2025-08-12,spare part,0
+2025-08-13,spare part,0
+2025-08-14,spare part,0
+2025-08-15,spare part,0
+2025-08-16,spare part,1
+2025-08-17,spare part,0
+2025-08-18,spare part,4
+2025-08-19,spare part,0
+2025-08-20,spare part,0
+2025-08-21,spare part,0
+2025-08-22,spare part,1
+2025-08-23,spare part,0
+2025-08-24,spare part,0
+2025-08-25,spare part,4
+2025-08-26,spare part,2
+2025-08-27,spare part,4
+2025-08-28,spare part,0
+2025-08-29,spare part,0
+2025-08-30,spare part,0
+2025-08-31,spare part,0
+2025-09-01,spare part,0
+2025-09-02,spare part,0
+2025-09-03,spare part,0
+2025-09-04,spare part,0
+2025-09-05,spare part,0
+2025-09-06,spare part,0
+2025-09-07,spare part,1
+2025-09-08,spare part,0
+2025-09-09,spare part,0
+2025-09-10,spare part,0
+2025-09-11,spare part,0
+2025-09-12,spare part,0
+2025-09-13,spare part,0
+2025-09-14,spare part,0
+2025-09-15,spare part,0
+2025-09-16,spare part,0
+2025-09-17,spare part,0
+2025-09-18,spare part,0
+2025-09-19,spare part,0
+2025-09-20,spare part,0
+2025-09-21,spare part,5
+2025-09-22,spare part,0
+2025-09-23,spare part,0
+2025-09-24,spare part,3
+2025-09-25,spare part,0
+2025-09-26,spare part,0
+2025-09-27,spare part,0
+2025-09-28,spare part,0
+2025-09-29,spare part,4
+2025-09-30,spare part,2
+2025-10-01,spare part,0
+2025-10-02,spare part,0
+2025-10-03,spare part,5
+2025-10-04,spare part,0
+2025-10-05,spare part,3
+2025-10-06,spare part,0
+2025-10-07,spare part,0
+2025-10-08,spare part,0
+2025-10-09,spare part,2
+2025-10-10,spare part,0
+2025-10-11,spare part,0
+2025-10-12,spare part,0
+2025-10-13,spare part,0
+2025-10-14,spare part,2
+2025-10-15,spare part,0
+2025-10-16,spare part,0
+2025-10-17,spare part,0
+2025-10-18,spare part,0
+2025-10-19,spare part,0
+2025-10-20,spare part,0
+2025-10-21,spare part,0
+2025-10-22,spare part,0
+2025-10-23,spare part,0
+2025-10-24,spare part,0
+2025-10-25,spare part,0
+2025-10-26,spare part,0
+2025-10-27,spare part,0
+2025-10-28,spare part,0
+2025-10-29,spare part,0
+2025-10-30,spare part,0
+2025-10-31,spare part,1
+2025-11-01,spare part,0
+2025-11-02,spare part,0
+2025-11-03,spare part,1
+2025-11-04,spare part,0
+2025-11-05,spare part,2
+2025-11-06,spare part,0
+2025-11-07,spare part,0
+2025-11-08,spare part,4
+2025-11-09,spare part,0
+2025-11-10,spare part,0
+2025-11-11,spare part,3
+2025-11-12,spare part,0
+2025-11-13,spare part,0
+2025-11-14,spare part,0
+2025-11-15,spare part,0
+2025-11-16,spare part,0
+2025-11-17,spare part,0
+2025-11-18,spare part,0
+2025-11-19,spare part,0
+2025-11-20,spare part,0
+2025-11-21,spare part,0
+2025-11-22,spare part,0
+2025-11-23,spare part,0
+2025-11-24,spare part,0
+2025-11-25,spare part,0
+2025-11-26,spare part,0
+2025-11-27,spare part,0
+2025-11-28,spare part,0
+2025-11-29,spare part,0
+2025-11-30,spare part,0
+2025-12-01,spare part,5
+2025-12-02,spare part,0
+2025-12-03,spare part,0
+2025-12-04,spare part,0
+2025-12-05,spare part,0
+2025-12-06,spare part,0
+2025-12-07,spare part,0
+2025-12-08,spare part,0
+2025-12-09,spare part,0
+2025-12-10,spare part,0
+2025-12-11,spare part,0
+2025-12-12,spare part,4
+2025-12-13,spare part,0
+2025-12-14,spare part,0
+2025-12-15,spare part,0
+2025-12-16,spare part,0
+2025-12-17,spare part,3
+2025-12-18,spare part,0
+2025-12-19,spare part,0
+2025-12-20,spare part,0
+2025-12-21,spare part,0
+2025-12-22,spare part,0
+2025-12-23,spare part,0
+2025-12-24,spare part,0
+2025-12-25,spare part,0
+2025-12-26,spare part,0
+2025-12-27,spare part,0
+2025-12-28,spare part,0
